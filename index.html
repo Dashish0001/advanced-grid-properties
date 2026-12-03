@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Grid Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Advanced Grid Properties</h1>
+        <p>Explore CSS Grid — Learn by Experimenting</p>
+    </header>
+
+    <main class="dashboard">
+
+        <!-- 1. REPEAT + FR -->
+        <section class="demo">
+            <h2>01. repeat() + fr</h2>
+            <p>Change the number and size of grid columns.</p>
+
+            <div class="repeat-grid">
+                <div>1</div>
+                <div>2</div>
+                <div>3</div>
+                <div>4</div>
+            </div>
+        </section>
+
+        <!-- 2. MIN -->
+        <section class="demo">
+            <h2>02. min()</h2>
+            <p>Grid track selects the smaller value.</p>
+
+            <div class="min-grid">
+                <div>min()</div>
+                <div>min()</div>
+            </div>
+        </section>
+
+        <!-- 3. MAX -->
+        <section class="demo">
+            <h2>03. max()</h2>
+            <p>Grid track selects the larger value.</p>
+
+            <div class="max-grid">
+                <div>max()</div>
+                <div>max()</div>
+            </div>
+        </section>
+
+        <!-- 4. MINMAX -->
+        <section class="demo">
+            <h2>04. minmax()</h2>
+            <p>Resize the browser to observe track boundaries.</p>
+
+            <div class="minmax-grid">
+                <div>Minimum 150px</div>
+                <div>Minimum 150px</div>
+            </div>
+        </section>
+
+        <!-- 5. CLAMP -->
+        <section class="demo clamp-demo">
+            <h2>05. clamp()</h2>
+            <p>Resize the browser to observe responsive typography.</p>
+
+            <h3 class="clamp-heading">Responsive Heading</h3>
+            <div class="clamp-box">Responsive Width</div>
+        </section>
+
+        <!-- 6. AUTO-FIT -->
+        <section class="demo">
+            <h2>06. auto-fit</h2>
+            <p>Empty tracks collapse and items expand.</p>
+
+            <div class="auto-fit-grid">
+                <div>Card 1</div>
+                <div>Card 2</div>
+                <div>Card 3</div>
+            </div>
+        </section>
+
+        <!-- 7. AUTO-FILL -->
+        <section class="demo">
+            <h2>07. auto-fill</h2>
+            <p>Empty tracks reserve their space.</p>
+
+            <div class="auto-fill-grid">
+                <div>Card 1</div>
+                <div>Card 2</div>
+                <div>Card 3</div>
+            </div>
+        </section>
+
+        <!-- 8. COMBINED RESPONSIVE GRID -->
+        <section class="demo">
+            <h2>08. Responsive Grid</h2>
+            <p>All the concepts working together.</p>
+
+            <div class="responsive-grid">
+                <div>HTML</div>
+                <div>CSS</div>
+                <div>JavaScript</div>
+                <div>TypeScript</div>
+                <div>React</div>
+                <div>Next.js</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Built with CSS Grid | Phoenix Developer Lab</p>
+    </footer>
+
+</body>
+</html>

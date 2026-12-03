@@ -1,0 +1,167 @@
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: 'Courier New', monospace;
+    background: #111827;
+    color: #f9fafb;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.header p {
+    color: #9ca3af;
+}
+
+/* DASHBOARD LAYOUT */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.demo {
+    min-width: 0;
+    padding: 22px;
+    background: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.demo h2 {
+    font-size: 18px;
+    color: #60a5fa;
+}
+
+.demo p {
+    color: #9ca3af;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 40px;
+}
+
+.demo div div {
+    display: grid;
+    place-items: center;
+    min-height: 75px;
+    padding: 10px;
+    background: #2563eb;
+    border: 1px solid #60a5fa;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* 01. REPEAT + FR */
+
+.repeat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* 02. MIN */
+
+.min-grid {
+    display: grid;
+    grid-template-columns: repeat(2, min(200px, 50%));
+    gap: 10px;
+}
+
+/* 03. MAX */
+
+.max-grid {
+    display: grid;
+    grid-template-columns: repeat(2, max(120px, 30%));
+    gap: 10px;
+}
+
+/* 04. MINMAX */
+
+.minmax-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(150px, 200px));
+    gap: 10px;
+}
+
+/* 05. CLAMP */
+
+.clamp-heading {
+    font-size: clamp(20px, 5vw, 42px);
+    color: #34d399;
+}
+
+.clamp-box {
+    width: clamp(150px, 80%, 350px);
+    min-height: 80px;
+    display: grid;
+    place-items: center;
+    background: #065f46;
+    border-radius: 8px;
+}
+
+/* 06. AUTO-FIT */
+
+.auto-fit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+/* 07. AUTO-FILL */
+
+.auto-fill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+/* 08. COMBINED RESPONSIVE GRID */
+
+.responsive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+}
+
+.responsive-grid div {
+    background: #4c1d95 !important;
+    border-color: #8b5cf6 !important;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+/* RESPONSIVE DASHBOARD */
+
+@media (max-width: 650px) {
+    body {
+        padding: 15px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}
